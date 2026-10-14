@@ -179,6 +179,16 @@ const allProducts: ProductEntry[] = [
     boletim: { file: "/assets/BOLETINS/FabVinil 501/Cópia de FICHA TÉCNICA ADESIVO PARA PISOS VINILICOS.pdf" },
     fds: [{ label: "FDS", file: "/assets/FDS/FabVinil 501/FDS_Hidrico_Quimica_Fab Vinil 501.pdf" }],
   },
+  {
+    id: "fabvinil-610", category: "vinilicos",
+    product: "FabVinil 610", tag: "Prática Instalação", slug: "fabvinil-610",
+    fds: [{ label: "FDS", file: "/assets/FDS/FabVinil 610/FDS_Hidrico_Quimica_Fab Vinil 610.pdf" }],
+  },
+  {
+    id: "fabgrip-3k-lixa-quimica", category: "vinilicos",
+    product: "FabGrip 3K Lixa Química", tag: "Excelente Desempenho", slug: "fabgrip-3k-lixa-quimica",
+    fds: [{ label: "FDS", file: "/assets/FDS/FabGrip 3K Lixa Quimica/FDS_Hidrico_Quimica_Fab Grip 3K Lixa Quimica.pdf" }],
+  },
 ];
 
 const btCount  = allProducts.filter(p => p.boletim).length;
