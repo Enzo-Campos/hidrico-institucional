@@ -4,6 +4,12 @@ import { useState } from "react";
 import Link from "next/link";
 import Breadcrumb from "../components/Breadcrumb";
 
+declare global {
+    interface Window {
+        gtag?: (...args: unknown[]) => void;
+    }
+}
+
 /* ── Icons ──────────────────────────────────────────────────────── */
 function WhatsAppIcon({ size = 20 }: { size?: number }) {
     return (
@@ -74,7 +80,7 @@ function InfoCard({ icon, label, children }: { icon: React.ReactNode; label: str
 
 /* ── Page ──────────────────────────────────────────────────────── */
 export default function ContatoPage() {
-    const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
+    const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
     const [form, setForm] = useState({ name: "", email: "", phone: "", subject: "", message: "" });
 
     function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
@@ -84,8 +90,20 @@ export default function ContatoPage() {
     async function handleSubmit(e: React.FormEvent) {
         e.preventDefault();
         setStatus("sending");
-        await new Promise(r => setTimeout(r, 1200));
+        try {
+            const res = await fetch("/api/contato", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(form),
+            });
+            if (!res.ok) throw new Error();
+        } catch {
+            setStatus("error");
+            return;
+        }
         setStatus("sent");
+        // Conversão Google Ads ("Contato")
+        window.gtag?.("event", "conversion", { send_to: "AW-18123878225/pqaoCMqu6qMcENHekcJD" });
     }
 
     const input = "w-full rounded-xl border px-4 py-3 text-sm text-gray-800 outline-none transition-all focus:border-green-600 focus:ring-2 focus:ring-green-100";
@@ -182,6 +200,12 @@ export default function ContatoPage() {
                                 >
                                     {status === "sending" ? "Enviando…" : "Enviar mensagem →"}
                                 </button>
+
+                                {status === "error" && (
+                                    <p className="text-sm text-center text-red-600">
+                                        Não foi possível enviar sua mensagem. Tente novamente ou fale conosco pelo WhatsApp.
+                                    </p>
+                                )}
 
                                 <p className="text-xs text-gray-400 text-center">
                                     Ou fale diretamente pelo{" "}
