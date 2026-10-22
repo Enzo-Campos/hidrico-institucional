@@ -29,6 +29,21 @@ function escapeHtml(value: string) {
     .replace(/'/g, "&#39;");
 }
 
+async function verifyCaptcha(token: string) {
+  if (!token) return false;
+  try {
+    const res = await fetch("https://api.hcaptcha.com/siteverify", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ secret: process.env.HCAPTCHA_SECRET ?? "", response: token }),
+    });
+    const result = await res.json();
+    return result.success === true;
+  } catch {
+    return false;
+  }
+}
+
 function field(data: Record<string, unknown>, key: string, max: number) {
   const value = data[key];
   return typeof value === "string" ? value.trim().slice(0, max) : "";
@@ -40,6 +55,10 @@ export async function POST(request: Request) {
     data = await request.json();
   } catch {
     return Response.json({ error: "Requisição inválida." }, { status: 400 });
+  }
+
+  if (!(await verifyCaptcha(field(data, "captchaToken", 5000)))) {
+    return Response.json({ error: "Confirme que você não é um robô." }, { status: 400 });
   }
 
   const name = field(data, "name", 200);

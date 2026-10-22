@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
+import HCaptcha from "@hcaptcha/react-hcaptcha";
 import Breadcrumb from "../components/Breadcrumb";
 
 declare global {
@@ -82,6 +83,8 @@ function InfoCard({ icon, label, children }: { icon: React.ReactNode; label: str
 export default function ContatoPage() {
     const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
     const [form, setForm] = useState({ name: "", email: "", phone: "", subject: "", message: "" });
+    const [captchaToken, setCaptchaToken] = useState("");
+    const captchaRef = useRef<HCaptcha>(null);
 
     function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
         setForm(prev => ({ ...prev, [e.target.name]: e.target.value }));
@@ -94,12 +97,16 @@ export default function ContatoPage() {
             const res = await fetch("/api/contato", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(form),
+                body: JSON.stringify({ ...form, captchaToken }),
             });
             if (!res.ok) throw new Error();
         } catch {
             setStatus("error");
             return;
+        } finally {
+            // o token do hCaptcha só vale para um envio
+            captchaRef.current?.resetCaptcha();
+            setCaptchaToken("");
         }
         setStatus("sent");
         // Conversão Google Ads ("Contato")
@@ -192,9 +199,19 @@ export default function ContatoPage() {
                                     <textarea required name="message" value={form.message} onChange={handleChange} rows={5} placeholder="Descreva sua dúvida ou solicitação..." className={input} style={{ ...inputBase, resize: "none" }} />
                                 </div>
 
+                                <div className="flex justify-center">
+                                    <HCaptcha
+                                        ref={captchaRef}
+                                        sitekey={process.env.NEXT_PUBLIC_HCAPTCHA_SITEKEY ?? ""}
+                                        languageOverride="pt-BR"
+                                        onVerify={setCaptchaToken}
+                                        onExpire={() => setCaptchaToken("")}
+                                    />
+                                </div>
+
                                 <button
                                     type="submit"
-                                    disabled={status === "sending"}
+                                    disabled={status === "sending" || !captchaToken}
                                     className="w-full py-4 rounded-full font-bold text-sm transition-all hover:brightness-110 active:scale-95 disabled:opacity-60"
                                     style={{ background: "#007800", color: "#fff" }}
                                 >
