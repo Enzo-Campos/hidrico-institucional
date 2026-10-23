@@ -3,7 +3,7 @@ export interface BlogSection {
   text: string;
   links?: { label: string; href: string }[];
   items?: { label: string; text: string }[];
-  image?: { src: string; alt: string; caption?: string };
+  image?: { src: string; alt: string; caption?: string; width?: number; height?: number };
   inlineLinks?: { text: string; href: string }[];
 }
 
@@ -308,6 +308,12 @@ export const posts: BlogPost[] = [
       },
       {
         text: "Com o FabFix, a obra começa com uma base mais preparada para sustentar as próximas etapas.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_linha-fab-fix.webp",
+          alt: "Linha FabFix da Hídrico Química",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Proteção contra umidade e mais estabilidade",
@@ -318,6 +324,12 @@ export const posts: BlogPost[] = [
       },
       {
         text: "Enquanto o FabFlex 700 protege contrapisos sujeitos à umidade ascendente, o FabFlex Primer Epóxi reforça a preparação de bases que exigem mais segurança antes da instalação. Já o FabFlex Safe Deck atua em decks de madeira, ajudando a proteger áreas externas contra umidade e variações do clima.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_linha-fab-flex.webp",
+          alt: "Linha FabFlex da Hídrico Química",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Adesivos para diferentes aplicações",
@@ -331,6 +343,12 @@ export const posts: BlogPost[] = [
           { label: "FabCol Super Rodapé", text: "garante praticidade na fixação de rodapés e guarnições." },
           { label: "FabCol PU Grama Sintética", text: "contribui para instalações de grama sintética com mais estabilidade." },
         ],
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_linha-fab-col.webp",
+          alt: "Linha FabCol de adesivos da Hídrico Química",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Acabamento e reparo em madeira",
@@ -341,6 +359,12 @@ export const posts: BlogPost[] = [
       },
       {
         text: "Mais do que corrigir detalhes, a FabMell P51 ajuda a valorizar a madeira e entregar um aspecto final mais contínuo.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_linha-fab-mel.webp",
+          alt: "FabMell P51, massa acrílica para madeira da Hídrico Química",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Linha para Vinílicos: um sistema específico para pisos vinílicos",
@@ -354,6 +378,12 @@ export const posts: BlogPost[] = [
       },
       {
         text: "Juntos, esses produtos formam um sistema pensado para pisos vinílicos, reunindo preparação, proteção, aderência e fixação em uma única linha.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_linha-vinilico.webp",
+          alt: "Linha para Vinílicos da Hídrico Química",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Portfólio pensado para todas as etapas",
@@ -392,6 +422,12 @@ export const posts: BlogPost[] = [
       },
       {
         text: "É nesse ponto que a Hídrico Química se destaca, oferecendo soluções desenvolvidas para garantir segurança, estabilidade e durabilidade em obras que exigem alta responsabilidade técnica. Com mais de 30 anos de atuação no mercado, a empresa participa de projetos onde precisão e confiabilidade são essenciais para o resultado.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_fabcol.webp",
+          alt: "FabCol PU 606, adesivo para pisos de madeira da Hídrico Química",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Um piso histórico exige mais do que aparência",
@@ -399,6 +435,12 @@ export const posts: BlogPost[] = [
       },
       {
         text: "Nesse cenário, a FabCol PU 606, uma das soluções de referência da Hídrico Química, foi a escolhida para garantir segurança, estabilidade e durabilidade na aplicação. O produto foi aplicado na instalação do piso Versailles Cumaru, da Indusparquet, no Salão Nobre do Palácio Iguaçu, sendo essencial para assegurar o desempenho necessário em um ambiente de grande circulação, onde a fixação precisa ser consistente ao longo do tempo.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_piso-pronto.webp",
+          alt: "Piso Versailles Cumaru instalado no Salão Nobre do Palácio Iguaçu",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Um projeto que une técnica, história e responsabilidade",
@@ -440,6 +482,12 @@ export const posts: BlogPost[] = [
       {
         heading: "Ignorar a presença de umidade",
         text: "A umidade é um dos fatores que mais comprometem uma instalação, principalmente quando não é considerada desde o início do processo. Em muitos casos, ela não aparece de forma evidente no momento da obra, mas pode interferir no desempenho do sistema ao longo do tempo. Umidade ascendente, umidade residual ou falta de proteção adequada da base podem provocar bolhas, descolamentos, perda de aderência e outros problemas que afetam a durabilidade da instalação. Por isso, uma avaliação precisa e o uso de soluções adequadas como o FabFlex Primer Epóxi, o FabFlex Safe Deck e o FabFlex 700 para proteção são cuidados essenciais para não comprometer o resultado.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_fabflex.webp",
+          alt: "Linha FabFlex de impermeabilizantes da Hídrico Química",
+          width: 628,
+          height: 280,
+        },
       },
       {
         heading: "Escolher o produto errado para a aplicação",
@@ -460,6 +508,12 @@ export const posts: BlogPost[] = [
       {
         heading: "Um bom resultado começa antes da instalação",
         text: "Evitar falhas em uma obra depende de planejamento, atenção às condições do ambiente e escolha correta dos produtos para cada etapa. Mais do que resolver um problema isolado, é importante enxergar o processo como um sistema completo, em que base, proteção, colagem, fixação e acabamento trabalham em conjunto. É nesse ponto que contar com soluções técnicas faz diferença. A Hídrico Química desenvolve linhas voltadas para diferentes momentos da aplicação, contribuindo para mais segurança, eficiência e desempenho do início ao fim do processo. Conheça as soluções da Hídrico Química e descubra como escolher o produto certo para cada etapa da sua obra.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_capa-de-blog_todos-os-produtos.webp",
+          alt: "Linha completa de produtos FabCol e FabMell da Hídrico Química",
+          width: 1376,
+          height: 768,
+        },
       },
     ],
   },

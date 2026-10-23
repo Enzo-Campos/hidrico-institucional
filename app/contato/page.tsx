@@ -1,8 +1,15 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
+import HCaptcha from "@hcaptcha/react-hcaptcha";
 import Breadcrumb from "../components/Breadcrumb";
+
+declare global {
+    interface Window {
+        gtag?: (...args: unknown[]) => void;
+    }
+}
 
 /* ── Icons ──────────────────────────────────────────────────────── */
 function WhatsAppIcon({ size = 20 }: { size?: number }) {
@@ -74,8 +81,10 @@ function InfoCard({ icon, label, children }: { icon: React.ReactNode; label: str
 
 /* ── Page ──────────────────────────────────────────────────────── */
 export default function ContatoPage() {
-    const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
+    const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
     const [form, setForm] = useState({ name: "", email: "", phone: "", subject: "", message: "" });
+    const [captchaToken, setCaptchaToken] = useState("");
+    const captchaRef = useRef<HCaptcha>(null);
 
     function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
         setForm(prev => ({ ...prev, [e.target.name]: e.target.value }));
@@ -84,8 +93,24 @@ export default function ContatoPage() {
     async function handleSubmit(e: React.FormEvent) {
         e.preventDefault();
         setStatus("sending");
-        await new Promise(r => setTimeout(r, 1200));
+        try {
+            const res = await fetch("/api/contato", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ ...form, captchaToken }),
+            });
+            if (!res.ok) throw new Error();
+        } catch {
+            setStatus("error");
+            return;
+        } finally {
+            // o token do hCaptcha só vale para um envio
+            captchaRef.current?.resetCaptcha();
+            setCaptchaToken("");
+        }
         setStatus("sent");
+        // Conversão Google Ads ("Contato")
+        window.gtag?.("event", "conversion", { send_to: "AW-18123878225/pqaoCMqu6qMcENHekcJD" });
     }
 
     const input = "w-full rounded-xl border px-4 py-3 text-sm text-gray-800 outline-none transition-all focus:border-green-600 focus:ring-2 focus:ring-green-100";
@@ -174,14 +199,30 @@ export default function ContatoPage() {
                                     <textarea required name="message" value={form.message} onChange={handleChange} rows={5} placeholder="Descreva sua dúvida ou solicitação..." className={input} style={{ ...inputBase, resize: "none" }} />
                                 </div>
 
+                                <div className="flex justify-center">
+                                    <HCaptcha
+                                        ref={captchaRef}
+                                        sitekey={process.env.NEXT_PUBLIC_HCAPTCHA_SITEKEY ?? ""}
+                                        languageOverride="pt-BR"
+                                        onVerify={setCaptchaToken}
+                                        onExpire={() => setCaptchaToken("")}
+                                    />
+                                </div>
+
                                 <button
                                     type="submit"
-                                    disabled={status === "sending"}
+                                    disabled={status === "sending" || !captchaToken}
                                     className="w-full py-4 rounded-full font-bold text-sm transition-all hover:brightness-110 active:scale-95 disabled:opacity-60"
                                     style={{ background: "#007800", color: "#fff" }}
                                 >
                                     {status === "sending" ? "Enviando…" : "Enviar mensagem →"}
                                 </button>
+
+                                {status === "error" && (
+                                    <p className="text-sm text-center text-red-600">
+                                        Não foi possível enviar sua mensagem. Tente novamente ou fale conosco pelo WhatsApp.
+                                    </p>
+                                )}
 
                                 <p className="text-xs text-gray-400 text-center">
                                     Ou fale diretamente pelo{" "}
