@@ -463,7 +463,132 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "linha-fabcol-solucoes-para-diferentes-colagens",
+    category: "Dicas",
+    title: "Linha FabCol: soluções para diferentes colagens",
+    excerpt: "Nem toda colagem exige o mesmo tipo de adesivo. Conheça a Linha FabCol e veja o que considerar para garantir uma fixação eficiente e duradoura em cada tipo de projeto.",
+    date: "23 Out 2026",
+    readTime: "7 min",
+    cover: "/assets/CAPA BLOG/hidrico_capa-de-blog_linha-fabcol.webp",
+    content: [
+      {
+        text: "Nem toda colagem exige o mesmo tipo de adesivo. As características da superfície, o material utilizado e as condições de aplicação influenciam a escolha do produto e o desempenho da instalação. Mas você sabe o que considerar para garantir uma fixação eficiente e duradoura? Descubra como a Linha FabCol atende às necessidades de cada projeto.",
+      },
+      {
+        heading: "Por que a escolha do adesivo faz tanta diferença?",
+        text: "Na construção civil, cada material apresenta propriedades que precisam ser consideradas durante a instalação. Enquanto alguns revestimentos exigem maior elasticidade para acompanhar movimentações, outros demandam resistência mecânica ou sustentação inicial.",
+      },
+      {
+        text: "A utilização de um produto inadequado pode provocar descolamentos, comprometer a estabilidade dos materiais e gerar reparos antes do esperado.",
+      },
+      {
+        text: "Por isso, conhecer as exigências de cada aplicação é fundamental para selecionar uma solução que ofereça o desempenho esperado.",
+      },
+      {
+        heading: "Cada aplicação apresenta necessidades específicas",
+        text: "Pisos de madeira, por exemplo, sofrem movimentações naturais relacionadas às variações de temperatura e umidade. Nesses casos, é importante utilizar soluções que considerem esse comportamento para preservar a integridade da instalação.",
+      },
+      {
+        text: "Em aplicações verticais, como a fixação de painéis em paredes, a sustentação inicial é um fator relevante. Já em reformas sobre revestimentos existentes, a baixa porosidade pode dificultar a aderência e exigir produtos específicos. Identificar essas particularidades contribui para uma execução mais segura e reduz o risco de problemas futuros.",
+      },
+      {
+        heading: "Linha FabCol: um leque de opções",
+        text: "Para atender a diferentes demandas de colagem, a Hídrico Química desenvolveu a Linha FabCol, que reúne adesivos destinados à instalação de pisos de madeira, revestimentos, acabamentos e outras aplicações.",
+      },
+      {
+        heading: "Colagem de pisos de madeira",
+        text: "A instalação de pavimentos de madeira exige produtos capazes de atender às particularidades do material e contribuir para o bom desempenho do sistema. Entre as soluções disponíveis estão:",
+        items: [
+          { label: "FabCol PU 606", text: "adesivo poliuretânico bicomponente com elevado poder de adesão e cura eficiente." },
+          { label: "FabCol PU 604", text: "combina boa aderência e praticidade de aplicação." },
+          { label: "FabCol MS H410", text: "proporciona alta elasticidade e absorção de tensões." },
+        ],
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_blog_fabcol-606-604-h410.webp",
+          alt: "FabCol PU 606, FabCol PU 604 e FabCol MS H410, adesivos da Linha FabCol para colagem de pisos de madeira",
+        },
+      },
+      {
+        heading: "Superfícies de baixa porosidade e aplicações estruturais",
+        text: "Reformas e projetos específicos podem envolver bases pouco absorventes ou situações que demandam maior resistência mecânica. Para esses casos, a Linha FabCol conta com:",
+        items: [
+          { label: "FabCol PU PP", text: "permite a instalação sobre revestimentos existentes, contribuindo para maior estabilidade da colagem." },
+          { label: "FabCol Fusion XT", text: "adesivo estrutural bicomponente com nanotecnologia, desenvolvido para aplicações que exigem elevada resistência à tração e compressão." },
+        ],
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_blog_fabcol-pu-pp-fusion-xt.webp",
+          alt: "FabCol PU PP e FabCol Fusion XT, adesivos da Linha FabCol para superfícies de baixa porosidade e aplicações estruturais",
+        },
+      },
+      {
+        heading: "Fixação vertical e acabamentos",
+        text: "Painéis, rodapés e elementos de acabamento precisam de produtos adequados às condições de instalação. Para essas aplicações, o portfólio oferece:",
+        items: [
+          { label: "FabCol PU 780 SV", text: "apresenta alta viscosidade e forte adesão inicial, favorecendo a fixação em superfícies verticais." },
+          { label: "FabCol Super Rodapé", text: "proporciona fixação firme e aplicação prática em rodapés, guarnições e outros acabamentos." },
+        ],
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_blog_fabcol-rodape-780sv.webp",
+          alt: "FabCol Super Rodapé e FabCol PU 780 SV, adesivos da Linha FabCol para fixação vertical e acabamentos",
+        },
+      },
+      {
+        heading: "Marcenaria e instalação de grama sintética",
+        text: "As soluções de colagem também estão presentes em outros segmentos, como o setor moveleiro e a instalação de superfícies esportivas e decorativas.",
+        items: [
+          { label: "FabCol PVA", text: "desenvolvida para montagem, fabricação e reparos em madeira, oferece boa aderência e acabamento limpo em materiais porosos." },
+          { label: "FabCol PU Grama Sintética", text: "proporciona resistência mecânica e estabilidade dimensional para instalações em áreas internas e externas." },
+        ],
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_blog_fabcol-pva-grama-sintetica.webp",
+          alt: "FabCol PVA e FabCol PU Grama Sintética, adesivos da Linha FabCol para marcenaria e instalação de grama sintética",
+        },
+      },
+      {
+        text: "Essa variedade permite que o profissional encontre alternativas compatíveis com diferentes materiais e condições de uso.",
+      },
+      {
+        heading: "Uma boa colagem também depende da preparação",
+        text: "Mesmo com o adesivo adequado, as condições da superfície podem interferir no resultado.",
+      },
+      {
+        text: "Bases com poeira, resíduos, irregularidades ou umidade inadequada podem prejudicar a aderência e aumentar o risco de falhas. Antes da aplicação, portanto, é essencial avaliar o substrato e verificar se ele está preparado para receber o produto.",
+      },
+      {
+        text: "Também é importante seguir as orientações técnicas do fabricante, respeitando os procedimentos de aplicação e os períodos de cura.",
+      },
+      {
+        text: "Esses cuidados ajudam a evitar retrabalhos e contribuem para preservar a qualidade da instalação ao longo do tempo.",
+      },
+      {
+        heading: "A solução certa para cada projeto",
+        text: "Da instalação de pisos de madeira à fixação de acabamentos, cada projeto apresenta desafios que exigem atenção aos materiais e às técnicas utilizadas.",
+      },
+      {
+        text: "Com um portfólio diversificado, a Linha FabCol da Hídrico Química oferece alternativas para diferentes tipos de colagem, apoiando profissionais da construção civil, da instalação de revestimentos e do setor moveleiro.",
+      },
+      {
+        text: "Conheça a Linha FabCol no site da Hídrico Química e descubra qual solução atende às necessidades do seu projeto.",
+        inlineLinks: [
+          { text: "Linha FabCol", href: "https://www.hidricoquimica.com.br/produtos" },
+        ],
+      },
+    ],
+  },
 ];
+
+const MONTHS_PT: Record<string, number> = {
+  jan: 0, fev: 1, mar: 2, abr: 3, mai: 4, jun: 5,
+  jul: 6, ago: 7, set: 8, out: 9, nov: 10, dez: 11,
+};
+
+function parsePostDate(date: string): number {
+  const [day, month, year] = date.toLowerCase().split(" ");
+  return new Date(Number(year), MONTHS_PT[month] ?? 0, Number(day)).getTime();
+}
+
+posts.sort((a, b) => parsePostDate(b.date) - parsePostDate(a.date));
 
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
