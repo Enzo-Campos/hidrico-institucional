@@ -29,7 +29,7 @@ export const products: Product[] = [
     tag: "Alto Desempenho",
     tagColor: "#007800",
     category: "Colagem de Pisos e Revestimentos de Madeira",
-    image: `${BASE}/b2143404f2019a7f475eeaace8e76131-4.png`,
+    image: `${BASE}/FabCol_606.webp`,
     fichaTecnica: "/assets/fabcol-pu-606-boletim-tecnico-rev0523.pdf",
     description:
       "Adesivo poliuretânico bicomponente de alto desempenho para instalação de pisos de madeira internos. Fácil aplicação, secagem rápida e resistência superior.",
@@ -58,8 +58,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Concreto", "Contrapiso cimentício", "Madeira"],
     related: [
-      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/1d75df36011faa86215a5b9753553542-15.png`, slug: "fabcol-fusion-xt" },
-      { title: "FabCol Cola para Pisos de Madeira PU 604", tag: "Alta Resistência", img: `${BASE}/5db05631849acb911bd0f8edba01a39d-3.png`, slug: "fabcol-cola-para-pisos-de-madeira-pu-604" },
+      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/FabCol_Fusion_XT.webp`, slug: "fabcol-fusion-xt" },
+      { title: "FabCol Cola para Pisos de Madeira PU 604", tag: "Alta Resistência", img: `${BASE}/FabCol_604.webp`, slug: "fabcol-cola-para-pisos-de-madeira-pu-604" },
     ],
   },
   {
@@ -68,7 +68,7 @@ export const products: Product[] = [
     tag: "Lançamento 2026",
     tagColor: "#d97706",
     category: "Colagem de Pisos e Revestimentos de Madeira",
-    image: `${BASE}/1d75df36011faa86215a5b9753553542-15.png`,
+    image: `${BASE}/FabCol_Fusion_XT.webp`,
     fichaTecnica: "/assets/BOLETINS/FABCOL FUSION XT/FUSION XT Boletim Tecnico.pdf",
     description:
       "Adesivo estrutural bicomponente à base de poliuretano de última geração para colagem de pisos de madeira. Tempo de trabalho superior a 30 min, sem odor e não inflamável.",
@@ -99,7 +99,7 @@ export const products: Product[] = [
     ],
     surfaces: ["Concreto", "Contrapiso cimentício", "Madeira", "Substratos diversos"],
     related: [
-      { title: "FabCol Cola para Pisos de Madeira PU 606", tag: "Alto Desempenho", img: `${BASE}/b2143404f2019a7f475eeaace8e76131-4.png`, slug: "fabcol-cola-para-pisos-de-madeira-pu-606" },
+      { title: "FabCol Cola para Pisos de Madeira PU 606", tag: "Alto Desempenho", img: `${BASE}/FabCol_606.webp`, slug: "fabcol-cola-para-pisos-de-madeira-pu-606" },
       { title: "FabCol MS H410", tag: "MS Polímero", img: `${BASE}/d1b51e7d527ab98de07290b7b187848d-16.png`, slug: "fabcol-ms-h410" },
     ],
   },
@@ -109,7 +109,7 @@ export const products: Product[] = [
     tag: "Super Cola",
     tagColor: "#007800",
     category: "Colagem de Rodapés",
-    image: `${BASE}/0a96e274f217d6a71b610290efe8472f-9.png`,
+    image: `${BASE}/FabCol_Rodape.webp`,
     description:
       "Adesivo especializado para instalação de rodapés e frisos. Fixação segura e duradoura que previne descolamentos com processo de aplicação simples.",
     specs: [
@@ -133,8 +133,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Parede de alvenaria", "Drywall", "MDF", "Madeira", "Concreto"],
     related: [
-      { title: "FabCol PVA", tag: "PVA", img: `${BASE}/abbd981f033e926e1507b68d4d9a5337-10.png`, slug: "fabcol-cola-branca-pva" },
-      { title: "FabMell P51", tag: "Massa Acrílica", img: `${BASE}/f460d9420f163c384572d4c15aaa3f18-11.png`, slug: "fabmell-massa-acrilica-para-madeira-p51" },
+      { title: "FabCol PVA", tag: "PVA", img: `${BASE}/FabCol_Cola_Branca.webp`, slug: "fabcol-cola-branca-pva" },
+      { title: "FabMell P51", tag: "Massa Acrílica", img: `${BASE}/FabMell_P51.webp`, slug: "fabmell-massa-acrilica-para-madeira-p51" },
     ],
   },
   {
@@ -143,7 +143,7 @@ export const products: Product[] = [
     tag: "Cola PU",
     tagColor: "#007800",
     category: "Cola para Grama Sintética",
-    image: `${BASE}/3fad2454102a29721d08dc9b58cde0dd-12.png`,
+    image: `${BASE}/FabCol_Grama_Sintetica.webp`,
     description:
       "Adesivo poliuretânico bicomponente desenvolvido para fixação de tapetes de grama sintética em áreas esportivas e paisagísticas. Alta resistência mecânica e estabilidade dimensional.",
     specs: [
@@ -170,8 +170,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Concreto", "Asfalto", "Borracha", "Substrato esportivo"],
     related: [
-      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/1d75df36011faa86215a5b9753553542-15.png`, slug: "fabcol-fusion-xt" },
-      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/ea27556fae4c71df9dbf0489e149c327-2.png`, slug: "fabflex-impermeabilizante-de-contrapiso" },
+      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/FabCol_Fusion_XT.webp`, slug: "fabcol-fusion-xt" },
+      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/FabFlex_700.webp`, slug: "fabflex-impermeabilizante-de-contrapiso" },
     ],
   },
   {
@@ -180,7 +180,7 @@ export const products: Product[] = [
     tag: "Piso sobre Piso",
     tagColor: "#007800",
     category: "Colagem de Pisos e Revestimentos de Madeira",
-    image: `${BASE}/ed5f023e7121f0d2c2dab31402e2edc2-5.png`,
+    image: `${BASE}/FabCol_Cola_PU_PP.webp`,
     fichaTecnica: "/assets/fabcol-pu-pp-boletim-tecnico-rev0523.pdf",
     description:
       "Adesivo estrutural bicomponente com promotores de adesão química para instalação de pisos de madeira sobre pisos existentes, sem necessidade de demolição.",
@@ -210,8 +210,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Cerâmica", "Mármore", "Granito", "Pedra natural", "Porcelanato", "Metal", "Vidro", "Concreto polido"],
     related: [
-      { title: "FabCol PU 780 SV", tag: "Fixação Vertical", img: `${BASE}/ef671627207b666f02def555305046ba-6.png`, slug: "fabcol-fixacao-vertical-pu-780-sv" },
-      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/2bd6f196ae588abe7f79e0a2a9ffa340-7.png`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
+      { title: "FabCol PU 780 SV", tag: "Fixação Vertical", img: `${BASE}/FabCol_780_SV.webp`, slug: "fabcol-fixacao-vertical-pu-780-sv" },
+      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/FabFlex_Primer_Epoxi.webp`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
     ],
   },
   {
@@ -220,7 +220,7 @@ export const products: Product[] = [
     tag: "Fixação Vertical",
     tagColor: "#007800",
     category: "Colagem de Pisos e Revestimentos de Madeira",
-    image: `${BASE}/ef671627207b666f02def555305046ba-6.png`,
+    image: `${BASE}/FabCol_780_SV.webp`,
     fichaTecnica: "/assets/fabcol-pu-780-sv-boletim-tecnico--rev0523.pdf",
     description:
       "Adesivo estrutural bicomponente de poliuretano de alta viscosidade para fixação em superfícies verticais: paredes, painéis cimentícios, metais, madeira, cerâmica e mármore.",
@@ -251,8 +251,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Paredes", "Painéis cimentícios", "Metais", "Madeira", "Ladrilhos de vidro", "Fibra de vidro", "Cerâmica", "Mármore"],
     related: [
-      { title: "FabCol Cola para Piso sobre Piso PU PP", tag: "Piso sobre Piso", img: `${BASE}/ed5f023e7121f0d2c2dab31402e2edc2-5.png`, slug: "fabcol-cola-para-piso-sobre-piso-pu-pp" },
-      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/1d75df36011faa86215a5b9753553542-15.png`, slug: "fabcol-fusion-xt" },
+      { title: "FabCol Cola para Piso sobre Piso PU PP", tag: "Piso sobre Piso", img: `${BASE}/FabCol_Cola_PU_PP.webp`, slug: "fabcol-cola-para-piso-sobre-piso-pu-pp" },
+      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/FabCol_Fusion_XT.webp`, slug: "fabcol-fusion-xt" },
     ],
   },
   {
@@ -291,8 +291,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Concreto", "Contrapiso cimentício", "Madeira", "Metais"],
     related: [
-      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/1d75df36011faa86215a5b9753553542-15.png`, slug: "fabcol-fusion-xt" },
-      { title: "FabCol Cola para Pisos de Madeira PU 606", tag: "Alto Desempenho", img: `${BASE}/b2143404f2019a7f475eeaace8e76131-4.png`, slug: "fabcol-cola-para-pisos-de-madeira-pu-606" },
+      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/FabCol_Fusion_XT.webp`, slug: "fabcol-fusion-xt" },
+      { title: "FabCol Cola para Pisos de Madeira PU 606", tag: "Alto Desempenho", img: `${BASE}/FabCol_606.webp`, slug: "fabcol-cola-para-pisos-de-madeira-pu-606" },
     ],
   },
   {
@@ -301,7 +301,7 @@ export const products: Product[] = [
     tag: "Bicompontente para Contrapisos",
     tagColor: "#007800",
     category: "Impermeabilizantes",
-    image: `${BASE}/2bd6f196ae588abe7f79e0a2a9ffa340-7.png`,
+    image: `${BASE}/FabFlex_Primer_Epoxi.webp`,
     fichaTecnica: "/assets/fabflex-primer-epoxi-boletim-tecnico-rev-1224.pdf",
     description:
       "Primer impermeabilizante bicomponente à base de resina epóxi de baixa viscosidade para proteção de contrapisos novos e envelhecidos contra umidade.",
@@ -329,8 +329,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Concreto", "Argamassa", "Madeira", "Pedra", "Cerâmica", "Metais"],
     related: [
-      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/ea27556fae4c71df9dbf0489e149c327-2.png`, slug: "fabflex-impermeabilizante-de-contrapiso" },
-      { title: "FabFlex 3000", tag: "Flexibilidade elevada", img: `${BASE}/Fab Flex 3000.webp`, slug: "fabflex-3000-impermeabilizante-flexivel" },
+      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/FabFlex_700.webp`, slug: "fabflex-impermeabilizante-de-contrapiso" },
+      { title: "FabFlex 3000", tag: "Flexibilidade elevada", img: `${BASE}/FabFlex_3000.webp`, slug: "fabflex-3000-impermeabilizante-flexivel" },
       { title: "FabFix", tag: "Aditivo Cimentício", img: `${BASE}/27b021d5fa9c60e91d9cefa058470993-1.png`, slug: "fabfix-aditivo-para-contrapiso-cimenticio" },
     ],
   },
@@ -340,7 +340,7 @@ export const products: Product[] = [
     tag: "Proteção para Madeira",
     tagColor: "#007800",
     category: "Impermeabilizantes",
-    image: `${BASE}/6710793c5670e37391f570d40dbe7496-8.png`,
+    image: `${BASE}/FabFlex_Safe_Deck.webp`,
     fichaTecnica: "/assets/fabflex-safe-deck-boletim-tecnico-rev0823.pdf",
     description:
       "Revestimento impermeabilizante elástico monocomponente para proteção de decks e superfícies de madeira contra umidade e intempéries. Forma uma membrana impermeável e aderente.",
@@ -369,9 +369,9 @@ export const products: Product[] = [
     ],
     surfaces: ["Decks de madeira", "Superfícies de madeira externas", "Madeira tratada"],
     related: [
-      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/2bd6f196ae588abe7f79e0a2a9ffa340-7.png`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
-      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/ea27556fae4c71df9dbf0489e149c327-2.png`, slug: "fabflex-impermeabilizante-de-contrapiso" },
-      { title: "FabMell P51", tag: "Massa Acrílica", img: `${BASE}/f460d9420f163c384572d4c15aaa3f18-11.png`, slug: "fabmell-massa-acrilica-para-madeira-p51" },
+      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/FabFlex_Primer_Epoxi.webp`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
+      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/FabFlex_700.webp`, slug: "fabflex-impermeabilizante-de-contrapiso" },
+      { title: "FabMell P51", tag: "Massa Acrílica", img: `${BASE}/FabMell_P51.webp`, slug: "fabmell-massa-acrilica-para-madeira-p51" },
     ],
   },
   {
@@ -380,7 +380,7 @@ export const products: Product[] = [
     tag: "Massa Acrílica",
     tagColor: "#007800",
     category: "Calafetos",
-    image: `${BASE}/f460d9420f163c384572d4c15aaa3f18-11.png`,
+    image: `${BASE}/FabMell_P51.webp`,
     fichaTecnica: "/assets/BOLETINS/FabMell/FABMELL P51 Boletim Tecnico.pdf",
     description:
       "Massa acrílica para reparo de superfícies de madeira e preenchimento de juntas de pisos. Formulada com emulsão acrílica de alta qualidade. Sem odor, fácil lixamento e múltiplas cores disponíveis.",
@@ -407,9 +407,9 @@ export const products: Product[] = [
     ],
     surfaces: ["Pisos de madeira", "Tábuas e tacos", "Madeira em geral"],
     related: [
-      { title: "FabFlex Safe Deck", tag: "Proteção para Madeira", img: `${BASE}/6710793c5670e37391f570d40dbe7496-8.png`, slug: "fabflex-impermeabilizante-para-madeira-safe-deck" },
-      { title: "FabCol Super Rodapé", tag: "Super Cola", img: `${BASE}/0a96e274f217d6a71b610290efe8472f-9.png`, slug: "fabcol-super-cola-para-rodape" },
-      { title: "FabCol PVA", tag: "PVA", img: `${BASE}/abbd981f033e926e1507b68d4d9a5337-10.png`, slug: "fabcol-cola-branca-pva" },
+      { title: "FabFlex Safe Deck", tag: "Proteção para Madeira", img: `${BASE}/FabFlex_Safe_Deck.webp`, slug: "fabflex-impermeabilizante-para-madeira-safe-deck" },
+      { title: "FabCol Super Rodapé", tag: "Super Cola", img: `${BASE}/FabCol_Rodape.webp`, slug: "fabcol-super-cola-para-rodape" },
+      { title: "FabCol PVA", tag: "PVA", img: `${BASE}/FabCol_Cola_Branca.webp`, slug: "fabcol-cola-branca-pva" },
     ],
   },
   {
@@ -418,7 +418,7 @@ export const products: Product[] = [
     tag: "Alta Resistência",
     tagColor: "#007800",
     category: "Colagem de Pisos e Revestimentos de Madeira",
-    image: `${BASE}/5db05631849acb911bd0f8edba01a39d-3.png`,
+    image: `${BASE}/FabCol_604.webp`,
     fichaTecnica: "/assets/fabcol-pu-604-boletim-tecnico-rev0523.pdf",
     description:
       "Adesivo poliuretânico bicomponente de alta resistência para instalação de pisos de madeira. Baixo teor de VOC, cura rápida e fácil aplicação com espátula dentada.",
@@ -446,8 +446,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Concreto", "Contrapiso cimentício", "Madeira"],
     related: [
-      { title: "FabCol Cola para Pisos de Madeira PU 606", tag: "Alto Desempenho", img: `${BASE}/b2143404f2019a7f475eeaace8e76131-4.png`, slug: "fabcol-cola-para-pisos-de-madeira-pu-606" },
-      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/1d75df36011faa86215a5b9753553542-15.png`, slug: "fabcol-fusion-xt" },
+      { title: "FabCol Cola para Pisos de Madeira PU 606", tag: "Alto Desempenho", img: `${BASE}/FabCol_606.webp`, slug: "fabcol-cola-para-pisos-de-madeira-pu-606" },
+      { title: "FabCol Fusion XT", tag: "Lançamento 2026", img: `${BASE}/FabCol_Fusion_XT.webp`, slug: "fabcol-fusion-xt" },
     ],
   },
   {
@@ -456,7 +456,7 @@ export const products: Product[] = [
     tag: "Impermeabilizante para Contrapiso",
     tagColor: "#007800",
     category: "Impermeabilizantes",
-    image: `${BASE}/ea27556fae4c71df9dbf0489e149c327-2.png`,
+    image: `${BASE}/FabFlex_700.webp`,
     fichaTecnica: "/assets/fabflex-700-boletim-tecnico-rev0523.pdf",
     description:
       "Impermeabilizante para contrapisos que protege contra umidade e garante a durabilidade do piso. Secagem rápida e compatível com múltiplos tipos de revestimento.",
@@ -482,8 +482,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Contrapiso cimentício", "Concreto"],
     related: [
-      { title: "FabFlex 3000", tag: "Flexibilidade elevada", img: `${BASE}/Fab Flex 3000.webp`, slug: "fabflex-3000-impermeabilizante-flexivel" },
-      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/2bd6f196ae588abe7f79e0a2a9ffa340-7.png`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
+      { title: "FabFlex 3000", tag: "Flexibilidade elevada", img: `${BASE}/FabFlex_3000.webp`, slug: "fabflex-3000-impermeabilizante-flexivel" },
+      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/FabFlex_Primer_Epoxi.webp`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
       { title: "FabFix", tag: "Aditivo Cimentício", img: `${BASE}/27b021d5fa9c60e91d9cefa058470993-1.png`, slug: "fabfix-aditivo-para-contrapiso-cimenticio" },
     ],
   },
@@ -493,7 +493,7 @@ export const products: Product[] = [
     tag: "Flexibilidade elevada",
     tagColor: "#007800",
     category: "Impermeabilizantes",
-    image: `${BASE}/Fab Flex 3000.webp`,
+    image: `${BASE}/FabFlex_3000.webp`,
     description:
       "Impermeabilizante flexível de poliuretano bicomponente para diferentes aplicações. Desenvolvido para acompanhar os movimentos das superfícies e oferecer proteção duradoura contra a umidade.",
     specs: [
@@ -520,9 +520,9 @@ export const products: Product[] = [
     ],
     surfaces: ["Concreto", "Contrapisos cimentícios", "Argamassas de regularização"],
     related: [
-      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/ea27556fae4c71df9dbf0489e149c327-2.png`, slug: "fabflex-impermeabilizante-de-contrapiso" },
+      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/FabFlex_700.webp`, slug: "fabflex-impermeabilizante-de-contrapiso" },
       { title: "FabFix", tag: "Aditivo Cimentício", img: `${BASE}/27b021d5fa9c60e91d9cefa058470993-1.png`, slug: "fabfix-aditivo-para-contrapiso-cimenticio" },
-      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/2bd6f196ae588abe7f79e0a2a9ffa340-7.png`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
+      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/FabFlex_Primer_Epoxi.webp`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
     ],
   },
   {
@@ -556,9 +556,9 @@ export const products: Product[] = [
     ],
     surfaces: ["Contrapiso cimentício", "Argamassa cimentícia"],
     related: [
-      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/ea27556fae4c71df9dbf0489e149c327-2.png`, slug: "fabflex-impermeabilizante-de-contrapiso" },
-      { title: "FabFlex 3000", tag: "Flexibilidade elevada", img: `${BASE}/Fab Flex 3000.webp`, slug: "fabflex-3000-impermeabilizante-flexivel" },
-      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/2bd6f196ae588abe7f79e0a2a9ffa340-7.png`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
+      { title: "FabFlex 700", tag: "Contrapiso", img: `${BASE}/FabFlex_700.webp`, slug: "fabflex-impermeabilizante-de-contrapiso" },
+      { title: "FabFlex 3000", tag: "Flexibilidade elevada", img: `${BASE}/FabFlex_3000.webp`, slug: "fabflex-3000-impermeabilizante-flexivel" },
+      { title: "FabFlex Primer Epóxi", tag: "Primer Epóxi", img: `${BASE}/FabFlex_Primer_Epoxi.webp`, slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi" },
     ],
   },
   {
@@ -567,7 +567,7 @@ export const products: Product[] = [
     tag: "PVA",
     tagColor: "#007800",
     category: "Colagem de Madeira em Geral",
-    image: `${BASE}/abbd981f033e926e1507b68d4d9a5337-10.png`,
+    image: `${BASE}/FabCol_Cola_Branca.webp`,
     description:
       "Adesivo PVA (acetato de polivinila) à base de água para colagem de madeira com excelente acabamento. Versátil, de fácil aplicação e alto rendimento.",
     specs: [
@@ -591,8 +591,8 @@ export const products: Product[] = [
     ],
     surfaces: ["Madeira em geral", "Formica", "Aglomerado", "Laminados", "Duratex", "Papel e papelão", "Superfícies porosas"],
     related: [
-      { title: "FabCol Super Rodapé", tag: "Super Cola", img: `${BASE}/0a96e274f217d6a71b610290efe8472f-9.png`, slug: "fabcol-super-cola-para-rodape" },
-      { title: "FabMell P51", tag: "Massa Acrílica", img: `${BASE}/f460d9420f163c384572d4c15aaa3f18-11.png`, slug: "fabmell-massa-acrilica-para-madeira-p51" },
+      { title: "FabCol Super Rodapé", tag: "Super Cola", img: `${BASE}/FabCol_Rodape.webp`, slug: "fabcol-super-cola-para-rodape" },
+      { title: "FabMell P51", tag: "Massa Acrílica", img: `${BASE}/FabMell_P51.webp`, slug: "fabmell-massa-acrilica-para-madeira-p51" },
     ],
   },
   {
@@ -629,9 +629,9 @@ export const products: Product[] = [
     ],
     surfaces: ["Reboco", "Superfícies lisas", "Ladrilhos", "Sobreposição de cerâmicas existentes"],
     related: [
-      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab primer 3.webp", slug: "fabprimer-3k" },
-      { title: "FabBlock 793", tag: "Barreira de Umidade", img: "/assets/produtos/fab block 2.webp", slug: "fabblock-793" },
-      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab vinil 1.webp", slug: "fabvinil-501" },
+      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab_Primer_3K.webp", slug: "fabprimer-3k" },
+      { title: "FabBlock 793", tag: "Barreira de Umidade", img: "/assets/produtos/Fab_Block_793.webp", slug: "fabblock-793" },
+      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab_Vinil_501.webp", slug: "fabvinil-501" },
     ],
   },
   {
@@ -640,7 +640,7 @@ export const products: Product[] = [
     tag: "Alto Rendimento",
     tagColor: "#027800",
     category: "Linha para Vinílicos",
-    image: "/assets/produtos/Fab primer 3.webp",
+    image: "/assets/produtos/Fab_Primer_3K.webp",
     fichaTecnica: "/assets/BOLETINS/FabPrimer 3K/Cópia de FICHA TÉCNICA PRIME BASE.pdf",
     description:
       "Primer base monocomponente projetado para regular a absorção e promover a aderência na sobreposição de contrapisos, parte da nova Linha para Vinílicos. Cria uma película protetora que auxilia na resistência contra a umidade superficial.",
@@ -669,8 +669,8 @@ export const products: Product[] = [
     surfaces: ["Lajes", "Placas cimentícias", "Drywall", "Paredes", "Pedras decorativas", "Massa corrida", "Gesso"],
     related: [
       { title: "FabGrip 3K", tag: "Alta Aderência", img: "/assets/produtos/Fab grip 2.webp", slug: "fabgrip-3k" },
-      { title: "FabBlock 793", tag: "Barreira de Umidade", img: "/assets/produtos/fab block 2.webp", slug: "fabblock-793" },
-      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab vinil 1.webp", slug: "fabvinil-501" },
+      { title: "FabBlock 793", tag: "Barreira de Umidade", img: "/assets/produtos/Fab_Block_793.webp", slug: "fabblock-793" },
+      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab_Vinil_501.webp", slug: "fabvinil-501" },
     ],
   },
   {
@@ -679,7 +679,7 @@ export const products: Product[] = [
     tag: "Barreira de Umidade",
     tagColor: "#027800",
     category: "Linha para Vinílicos",
-    image: "/assets/produtos/fab block 2.webp",
+    image: "/assets/produtos/Fab_Block_793.webp",
     fichaTecnica: "/assets/BOLETINS/FabBlock 793/Cópia de FICHA TÉCNICA BLOQUEADOR DE VAPOR DE UMIDADE (1).pdf",
     description:
       "Primer epóxi bicomponente livre de solventes, desenvolvido para mitigar problemas de umidade em lajes e contrapisos cimentícios. Essencial para proteger revestimentos sensíveis, ele integra a nova Linha para Vinílicos.",
@@ -708,8 +708,8 @@ export const products: Product[] = [
     surfaces: ["Bases de concreto", "Contrapisos cimentícios", "Lajes"],
     related: [
       { title: "FabGrip 3K", tag: "Alta Aderência", img: "/assets/produtos/Fab grip 2.webp", slug: "fabgrip-3k" },
-      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab primer 3.webp", slug: "fabprimer-3k" },
-      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab vinil 1.webp", slug: "fabvinil-501" },
+      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab_Primer_3K.webp", slug: "fabprimer-3k" },
+      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab_Vinil_501.webp", slug: "fabvinil-501" },
     ],
   },
   {
@@ -718,7 +718,7 @@ export const products: Product[] = [
     tag: "Fixação Imediata",
     tagColor: "#027800",
     category: "Linha para Vinílicos",
-    image: "/assets/produtos/Fab vinil 1.webp",
+    image: "/assets/produtos/Fab_Vinil_501.webp",
     fichaTecnica: "/assets/BOLETINS/FabVinil 501/Cópia de FICHA TÉCNICA ADESIVO PARA PISOS VINILICOS.pdf",
     description:
       "Adesivo acrílico monocomponente reforçado com carga mineral, desenvolvido para a instalação de revestimentos flexíveis na nova Linha para Vinílicos, proporcionando alta fixação inicial.",
@@ -747,8 +747,8 @@ export const products: Product[] = [
     surfaces: ["Revestimentos vinílicos", "Pisos emborrachados", "Contrapisos nivelados ou regularizados (uso interno)"],
     related: [
       { title: "FabGrip 3K", tag: "Alta Aderência", img: "/assets/produtos/Fab grip 2.webp", slug: "fabgrip-3k" },
-      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab primer 3.webp", slug: "fabprimer-3k" },
-      { title: "FabBlock 793", tag: "Barreira de Umidade", img: "/assets/produtos/fab block 2.webp", slug: "fabblock-793" },
+      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab_Primer_3K.webp", slug: "fabprimer-3k" },
+      { title: "FabBlock 793", tag: "Barreira de Umidade", img: "/assets/produtos/Fab_Block_793.webp", slug: "fabblock-793" },
     ],
   },
   {
@@ -757,7 +757,7 @@ export const products: Product[] = [
     tag: "Prática Instalação",
     tagColor: "#027800",
     category: "Linha para Vinílicos",
-    image: `${BASE}/Hidrico-Quimica_FAB-VINIL-610.webp`,
+    image: `${BASE}/Fab_Vinil_610.webp`,
     description:
       "Adesivo acrílico monocomponente que integra a Linha para Vinílicos. Desenvolvido para oferecer alta aderência, praticidade e mais agilidade na instalação de revestimentos.",
     specs: [
@@ -788,8 +788,8 @@ export const products: Product[] = [
     surfaces: ["Mantas vinílicas homogêneas e heterogêneas", "Pisos vinílicos em mantas", "Pisos PVC em ambientes residenciais, comerciais e industriais leves"],
     related: [
       { title: "FabGrip 3K", tag: "Alta Aderência", img: "/assets/produtos/Fab grip 2.webp", slug: "fabgrip-3k" },
-      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab primer 3.webp", slug: "fabprimer-3k" },
-      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab vinil 1.webp", slug: "fabvinil-501" },
+      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab_Primer_3K.webp", slug: "fabprimer-3k" },
+      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab_Vinil_501.webp", slug: "fabvinil-501" },
     ],
   },
   {
@@ -798,7 +798,7 @@ export const products: Product[] = [
     tag: "Excelente Desempenho",
     tagColor: "#027800",
     category: "Linha para Vinílicos",
-    image: `${BASE}/Hidrico-Quimica_FAB-GRIP-3K-Lixa-Quimica.webp`,
+    image: `${BASE}/Fab_Grip_3K_Lixa_Quimica.webp`,
     description:
       "Primer monocomponente desenvolvido para preparar superfícies antes da instalação de revestimentos. Como integrante da Linha para Vinílicos, auxilia em aplicações de sobreposição, contribuindo para uma instalação mais segura e eficiente.",
     specs: [
@@ -827,8 +827,8 @@ export const products: Product[] = [
     surfaces: ["Sobreposições de cerâmicas existentes", "Reboco", "Paredes"],
     related: [
       { title: "FabGrip 3K", tag: "Alta Aderência", img: "/assets/produtos/Fab grip 2.webp", slug: "fabgrip-3k" },
-      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab primer 3.webp", slug: "fabprimer-3k" },
-      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab vinil 1.webp", slug: "fabvinil-501" },
+      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab_Primer_3K.webp", slug: "fabprimer-3k" },
+      { title: "FabVinil 501", tag: "Fixação Imediata", img: "/assets/produtos/Fab_Vinil_501.webp", slug: "fabvinil-501" },
     ],
   },
   {
@@ -867,7 +867,7 @@ export const products: Product[] = [
     surfaces: ["Contrapisos cimentícios", "Bases de concreto", "Cerâmicas", "Porcelanatos", "Ladrilhos hidráulicos"],
     related: [
       { title: "FabPlan H50", tag: "Regularização de superfícies", img: `${BASE}/Fab plan H50.webp`, slug: "fab-plan-h50" },
-      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab primer 3.webp", slug: "fabprimer-3k" },
+      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab_Primer_3K.webp", slug: "fabprimer-3k" },
       { title: "FabGrip 3K", tag: "Alta Aderência", img: "/assets/produtos/Fab grip 2.webp", slug: "fabgrip-3k" },
     ],
   },
@@ -905,7 +905,7 @@ export const products: Product[] = [
     surfaces: ["Contrapisos cimentícios", "Bases de concreto", "Cerâmicas", "Porcelanatos", "Ladrilhos hidráulicos", "Madeira"],
     related: [
       { title: "FabPlan H10", tag: "Nivelamento de base", img: `${BASE}/Fab plan H10.webp`, slug: "fab-plan-h10" },
-      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab primer 3.webp", slug: "fabprimer-3k" },
+      { title: "FabPrimer 3K", tag: "Alto Rendimento", img: "/assets/produtos/Fab_Primer_3K.webp", slug: "fabprimer-3k" },
       { title: "FabGrip 3K", tag: "Alta Aderência", img: "/assets/produtos/Fab grip 2.webp", slug: "fabgrip-3k" },
     ],
   },

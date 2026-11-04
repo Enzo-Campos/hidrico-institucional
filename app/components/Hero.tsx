@@ -11,7 +11,7 @@ const lines = [
     tab: "Pisos e Revestimentos de Madeira",
     tagline: "FabCol · PU Bicomponente",
     headline: "Fusion XT",
-    image: `${BASE}/1d75df36011faa86215a5b9753553542-15.png`,
+    image: `${BASE}/FabCol_Fusion_XT.webp`,
     href: "/produtos",
     specs: [
       { label: "Compressão", value: "45 MPa", top: "1rem", left: "1rem", right: "auto", bottom: "auto" },
@@ -24,7 +24,7 @@ const lines = [
     tab: "Pisos Vinílicos",
     tagline: "Linha para Vinílicos · Lançamento",
     headline: "FabVinil 501",
-    image: "/assets/produtos/Fab%20vinil%201.webp",
+    image: "/assets/produtos/Fab_Vinil_501.webp",
     href: "/produtos/fabvinil-501",
     specs: [
       { label: "Consumo", value: "0,3 kg/m²", top: "1rem", left: "1rem", right: "auto", bottom: "auto" },
@@ -37,7 +37,7 @@ const lines = [
     tab: "Grama Sintética",
     tagline: "FabCol · Linha Grama",
     headline: "Fixação para qualquer clima.",
-    image: `${BASE}/3fad2454102a29721d08dc9b58cde0dd-12.png`,
+    image: `${BASE}/FabCol_Grama_Sintetica.webp`,
     href: "/produtos",
     specs: [
       { label: "Temperatura", value: "80 °C", top: "1rem", left: "1rem", right: "auto", bottom: "auto" },
@@ -50,7 +50,7 @@ const lines = [
     tab: "Impermeabilizantes",
     tagline: "Linha Proteção",
     headline: "FabFlex Epóxi",
-    image: `${BASE}/2bd6f196ae588abe7f79e0a2a9ffa340-7.png`,
+    image: `${BASE}/FabFlex_Primer_Epoxi.webp`,
     href: "/produtos",
     specs: [
       { label: "Faixa térmica", value: "±80 °C", top: "1rem", left: "1rem", right: "auto", bottom: "auto" },
