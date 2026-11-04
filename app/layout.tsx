@@ -43,24 +43,38 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={jakarta.variable}>
       <body className="min-h-full flex flex-col antialiased">
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-MGNGLNGD"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+
         <Navbar />
         <main>{children}</main>
         <Footer />
         <WhatsAppButton />
 
-        {/* Google tag (gtag.js) — Google Ads */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-18123878225"
-          strategy="afterInteractive"
-        />
-        <Script id="google-ads-gtag" strategy="afterInteractive">
+        {/* Google Tag Manager
+            A tag do Google Ads (AW-18123878225) é carregada pelo próprio GTM
+            (acionamento "Initialization - All Pages"). Aqui só definimos a
+            função gtag(), usada para disparar a conversão no formulário de contato. */}
+        <Script id="google-tag-manager" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'AW-18123878225');
+            window.gtag = gtag;
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-MGNGLNGD');
           `}
         </Script>
+
       </body>
     </html>
   );

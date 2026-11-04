@@ -8,6 +8,7 @@ import Breadcrumb from "../components/Breadcrumb";
 declare global {
     interface Window {
         gtag?: (...args: unknown[]) => void;
+        dataLayer?: unknown[];
     }
 }
 
@@ -111,6 +112,8 @@ export default function ContatoPage() {
         setStatus("sent");
         // Conversão Google Ads ("Contato")
         window.gtag?.("event", "conversion", { send_to: "AW-18123878225/pqaoCMqu6qMcENHekcJD" });
+        // Evento para o Google Tag Manager (gatilho "Evento personalizado": generate_lead)
+        window.dataLayer?.push({ event: "generate_lead", form: "contato" });
     }
 
     const input = "w-full rounded-xl border px-4 py-3 text-sm text-gray-800 outline-none transition-all focus:border-green-600 focus:ring-2 focus:ring-green-100";
