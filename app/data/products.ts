@@ -302,7 +302,7 @@ export const products: Product[] = [
     tagColor: "#007800",
     category: "Impermeabilizantes",
     image: `${BASE}/FabFlex_Primer_Epoxi.webp`,
-    fichaTecnica: "/assets/fabflex-primer-epoxi-boletim-tecnico-rev-1224.pdf",
+    fichaTecnica: "/assets/BOLETINS/FabFlex Primer Epoxi/FABFLEX_PRIMER_EPOXI_Ficha_Tecnica.pdf",
     description:
       "Primer impermeabilizante bicomponente à base de resina epóxi de baixa viscosidade para proteção de contrapisos novos e envelhecidos contra umidade.",
     specs: [
@@ -341,7 +341,7 @@ export const products: Product[] = [
     tagColor: "#007800",
     category: "Impermeabilizantes",
     image: `${BASE}/FabFlex_Safe_Deck.webp`,
-    fichaTecnica: "/assets/fabflex-safe-deck-boletim-tecnico-rev0823.pdf",
+    fichaTecnica: "/assets/BOLETINS/FabFlex Safe Deck/FABFLEX_SAFE_DECK_Ficha_Tecnica.pdf",
     description:
       "Revestimento impermeabilizante elástico monocomponente para proteção de decks e superfícies de madeira contra umidade e intempéries. Forma uma membrana impermeável e aderente.",
     specs: [
@@ -457,7 +457,7 @@ export const products: Product[] = [
     tagColor: "#007800",
     category: "Impermeabilizantes",
     image: `${BASE}/FabFlex_700.webp`,
-    fichaTecnica: "/assets/fabflex-700-boletim-tecnico-rev0523.pdf",
+    fichaTecnica: "/assets/BOLETINS/FabFlex 700/FABFLEX_700_Ficha_Tecnica.pdf",
     description:
       "Impermeabilizante para contrapisos que protege contra umidade e garante a durabilidade do piso. Secagem rápida e compatível com múltiplos tipos de revestimento.",
     specs: [
@@ -494,6 +494,7 @@ export const products: Product[] = [
     tagColor: "#007800",
     category: "Impermeabilizantes",
     image: `${BASE}/FabFlex_3000.webp`,
+    fichaTecnica: "/assets/BOLETINS/FabFlex 3000/FABFLEX_3000_Ficha_Tecnica.pdf",
     description:
       "Impermeabilizante flexível de poliuretano bicomponente para diferentes aplicações. Desenvolvido para acompanhar os movimentos das superfícies e oferecer proteção duradoura contra a umidade.",
     specs: [
@@ -838,6 +839,7 @@ export const products: Product[] = [
     tagColor: "#007800",
     category: "Autonivelante para Contrapiso",
     image: `${BASE}/Fab plan H10.webp`,
+    fichaTecnica: "/assets/BOLETINS/FabPlan H10/FABPLAN_H10_Ficha_Tecnica.pdf",
     description:
       "Autonivelante cimentício desenvolvido para regularização e preparação de substratos. Sua formulação proporciona uniformidade e resistência, criando uma superfície ideal para receber diversos revestimentos.",
     specs: [
@@ -878,6 +880,7 @@ export const products: Product[] = [
     tagColor: "#007800",
     category: "Autonivelante para Contrapiso",
     image: `${BASE}/Fab plan H50.webp`,
+    fichaTecnica: "/assets/BOLETINS/FabPlan H50/FABPLAN_H50_Ficha_Tecnica.pdf",
     description:
       "Autonivelante cimentício desenvolvido para agilizar a preparação de bases e a sequência da obra. Com boa fluidez e liberação rápida para revestimentos, proporciona uma superfície uniforme e adequada para aplicações diversas.",
     specs: [

@@ -94,7 +94,7 @@ const allProducts: ProductEntry[] = [
   {
     id: "primer-epoxi", category: "imperme",
     product: "FabFlex Impermeabilizante de Contrapiso Primer Epóxi", tag: "Primer Epóxi", slug: "fabflex-impermeabilizante-de-contrapiso-primer-epoxi",
-    boletim: { file: "/assets/BOLETINS/Primer epóxi/Cópia de FABFLEX®️ PRIMER EPÓXI · Boletim Técnico · Rev-12-24.pdf", rev: "Dez/24" },
+    boletim: { file: "/assets/BOLETINS/FabFlex Primer Epoxi/FABFLEX_PRIMER_EPOXI_Ficha_Tecnica.pdf" },
     fds: [
       { label: "Comp. A", file: "/assets/FDS/Fabflex Primer Epóxi/FDS_Hidrico_Quimica_FabFlex_Primer_Epox_Componente_A.pdf" },
       { label: "Comp. B", file: "/assets/FDS/Fabflex Primer Epóxi/FDS_Hidrico_Quimica_FabFlex_Primer_Epox_Componente_B.pdf" },
@@ -103,17 +103,22 @@ const allProducts: ProductEntry[] = [
   {
     id: "safe-deck", category: "imperme",
     product: "FabFlex Impermeabilizante para Madeira Safe Deck", tag: "Proteção para Madeira", slug: "fabflex-impermeabilizante-para-madeira-safe-deck",
-    boletim: { file: "/assets/BOLETINS/Safe Deck/Cópia de FABFLEX®️ SAFE DECK · Boletim Técnico · Rev-05-2024.pdf", rev: "Mai/24" },
+    boletim: { file: "/assets/BOLETINS/FabFlex Safe Deck/FABFLEX_SAFE_DECK_Ficha_Tecnica.pdf" },
     fds: [{ label: "FDS", file: "/assets/FDS/Safe Deck/FDS_Hidrico_Quimica_FabFlex_Safe_Deck.pdf" }],
   },
   {
     id: "fabflex-700", category: "imperme",
     product: "FabFlex Impermeabilizante de Contrapiso", tag: "Contrapiso", slug: "fabflex-impermeabilizante-de-contrapiso",
-    boletim: { file: "/assets/BOLETINS/Fabflex/Cópia de FABFLEX®️ 700 · Boletim Técnico.pdf" },
+    boletim: { file: "/assets/BOLETINS/FabFlex 700/FABFLEX_700_Ficha_Tecnica.pdf" },
     fds: [
       { label: "Comp. A", file: "/assets/FDS/Fabflex/FDS_Hidrico_Quimica_FabFlex_700_Componente A.pdf" },
       { label: "Comp. B", file: "/assets/FDS/Fabflex/FDS_Hidrico_Quimica_FabFlex_700_Componente B.pdf" },
     ],
+  },
+  {
+    id: "fabflex-3000", category: "imperme",
+    product: "FabFlex 3000", tag: "Flexibilidade elevada", slug: "fabflex-3000-impermeabilizante-flexivel",
+    boletim: { file: "/assets/BOLETINS/FabFlex 3000/FABFLEX_3000_Ficha_Tecnica.pdf" },
   },
   // ── Aditivos ──
   {
@@ -144,11 +149,13 @@ const allProducts: ProductEntry[] = [
   {
     id: "fab-plan-h10", category: "autonivelante",
     product: "FabPlan H10", tag: "Nivelamento de base", slug: "fab-plan-h10",
+    boletim: { file: "/assets/BOLETINS/FabPlan H10/FABPLAN_H10_Ficha_Tecnica.pdf" },
     fds: [{ label: "FDS", file: "/assets/FDS/FAB PLAN H10/FDS_Hidrico_Quimica_Autonivelante_FAB_PLAN_H10.pdf" }],
   },
   {
     id: "fab-plan-h50", category: "autonivelante",
     product: "FabPlan H50", tag: "Regularização de superfícies", slug: "fab-plan-h50",
+    boletim: { file: "/assets/BOLETINS/FabPlan H50/FABPLAN_H50_Ficha_Tecnica.pdf" },
     fds: [{ label: "FDS", file: "/assets/FDS/FAB PLAN H50/FDS_Hidrico_Quimica_Autonivelante_FAB_PLAN_H50.pdf" }],
   },
   // ── Linha para Vinílicos ──
