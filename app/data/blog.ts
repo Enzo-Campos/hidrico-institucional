@@ -32,6 +32,120 @@ export const CATEGORY_BG: Record<string, string> = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "pisos-vinilicos-da-preparacao-a-colagem-eficiente",
+    category: "Dicas",
+    title: "Pisos vinílicos: da preparação à colagem eficiente",
+    excerpt:
+      "O preparo da base, o controle da umidade e o tempo disponível para posicionar as peças podem determinar o sucesso da instalação de um piso vinílico. Entenda os cuidados essenciais e conheça as soluções da Hídrico Química para cada fase do processo.",
+    date: "08 Dez 2026",
+    readTime: "5 min",
+    cover: "/assets/CAPA BLOG/hidrico_capa-de-blog_pisos-vinilicos.webp",
+    content: [
+      {
+        text: "Uma instalação de piso vinílico exige mais atenção ao acabamento. O preparo da base, o controle da umidade e o tempo disponível para posicionar as peças podem determinar o sucesso do trabalho. Mas como organizar essas etapas para evitar atrasos e retrabalhos? Entenda os cuidados essenciais e conheça as soluções da Hídrico Química para cada fase do processo.",
+      },
+      {
+        heading: "O que pode comprometer a instalação de um piso vinílico?",
+        text: "Embora sejam utilizados em diferentes ambientes residenciais e comerciais, os pisos vinílicos exigem cuidados específicos durante o assentamento. Irregularidades no contrapiso, excesso de umidade e falhas na aplicação do adesivo podem provocar bolhas, descolamentos e alterações no acabamento.",
+      },
+      {
+        text: "O planejamento também merece atenção. Espalhar o produto em áreas muito grandes ou ultrapassar o período recomendado para posicionar as peças pode prejudicar a fixação e gerar retrabalhos.",
+      },
+      {
+        text: "Por isso, avaliar a base e organizar a execução são medidas fundamentais para evitar problemas que nem sempre aparecem imediatamente.",
+      },
+      {
+        heading: "A preparação da base é o primeiro passo",
+        text: "Um contrapiso aparentemente pronto pode esconder fatores capazes de comprometer o resultado. Poeira, gordura, partes soltas e desníveis dificultam a aderência, tornando necessária uma avaliação antes do assentamento.",
+      },
+      {
+        text: "Para essa etapa, a Hídrico Química oferece o FabPrimer 3K, primer monocomponente que auxilia na preparação da base e favorece a aderência dos materiais aplicados posteriormente.",
+        inlineLinks: [
+          { text: "FabPrimer 3K", href: "/produtos/fabprimer-3k" },
+        ],
+      },
+      {
+        text: "Em reformas, o desafio pode ser maior, especialmente quando o novo revestimento será instalado sobre pisos existentes. Nessas situações, tanto o FabGrip 3K quanto o FabGrip 3K Lixa Química atuam como promotores de aderência e ancoragem em bases lisas ou pouco absorventes, como cerâmicas. Ambos são monocomponentes e prontos para uso, oferecendo praticidade na preparação para as etapas seguintes.",
+        inlineLinks: [
+          { text: "FabGrip 3K", href: "/produtos/fabgrip-3k" },
+        ],
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_blog_fabprimer-3k.webp",
+          alt: "FabPrimer 3K, primer monocomponente da Hídrico Química para preparação da base",
+        },
+      },
+      {
+        heading: "Umidade: o problema que pode aparecer depois",
+        text: "Nem sempre os riscos estão visíveis. Um contrapiso pode parecer seco e ainda apresentar umidade capaz de prejudicar os materiais aplicados sobre ele.",
+      },
+      {
+        text: "A situação exige atenção especial em áreas térreas e locais sujeitos à umidade ascendente, já que os efeitos podem surgir apenas depois da conclusão da obra.",
+      },
+      {
+        text: "O FabBlock 793, produto bicomponente à base de resina epóxi, foi desenvolvido para atuar como barreira contra a umidade em bases cimentícias, auxiliando na proteção de revestimentos sensíveis, como os vinílicos.",
+        inlineLinks: [
+          { text: "FabBlock 793", href: "/produtos/fabblock-793" },
+        ],
+      },
+      {
+        text: "Após sua cura completa, a Hídrico orienta a utilização do FabGrip 3K para promover a ancoragem necessária à sequência do sistema. Esse cuidado preventivo ajuda a reduzir o risco de intervenções futuras e torna o processo mais confiável.",
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_blog_fabblock-793.webp",
+          alt: "FabBlock 793, barreira de umidade epóxi bicomponente da Hídrico Química",
+        },
+      },
+      {
+        heading: "Tempo em aberto: como ele influencia a colagem?",
+        text: "Na hora da colagem, o tempo disponível para posicionar o revestimento, conhecido como tempo em aberto, merece atenção especial. Esse intervalo deve ser respeitado para que o adesivo mantenha as condições adequadas de fixação.",
+      },
+      {
+        text: "Quando o profissional trabalha além do período recomendado, pode comprometer o resultado. Por outro lado, planejar a distribuição das peças e dividir o ambiente em áreas menores ajuda a aproveitar melhor o produto.",
+      },
+      {
+        text: "A Hídrico Química oferece duas alternativas para essa fase, com características distintas. O FabVinil 501 é um adesivo acrílico monocomponente que permite a aplicação imediata do piso, sem necessidade de aguardar a formação de tack. Seu tempo em aberto varia de 5 a 25 minutos, conforme as condições climáticas, sendo recomendado trabalhar em áreas que possam ser concluídas em aproximadamente 10 a 15 minutos.",
+        inlineLinks: [
+          { text: "FabVinil 501", href: "/produtos/fabvinil-501" },
+        ],
+      },
+      {
+        text: "Já o FabVinil 610, adesivo acrílico com tack permanente, apresenta tempo em aberto de até 45 minutos, proporcionando uma janela maior para o posicionamento das peças. Ambos são prontos para uso e desenvolvidos para oferecer aderência e estabilidade. A escolha deve considerar o tipo de revestimento, as características do ambiente e as orientações técnicas de cada produto.",
+        inlineLinks: [
+          { text: "FabVinil 610", href: "/produtos/fabvinil-610" },
+        ],
+        image: {
+          src: "/assets/BLOG IMAGENS/hidrico_blog_fabvinil-501-610.webp",
+          alt: "FabVinil 501 e FabVinil 610, adesivos acrílicos da Hídrico Química para pisos vinílicos",
+        },
+      },
+      {
+        heading: "Como evitar atrasos e retrabalhos?",
+        text: "Ganhar produtividade não significa acelerar todas as etapas. Muitas vezes, o segredo está em preparar o serviço para que a execução aconteça sem interrupções desnecessárias.",
+      },
+      {
+        text: "Antes de iniciar a colagem, é importante conferir o nivelamento, planejar a disposição das peças e deixar os materiais e equipamentos organizados. A temperatura do ambiente e a aclimatação do piso também precisam ser consideradas, assim como o uso das ferramentas recomendadas pelo fabricante.",
+      },
+      {
+        text: "Outro cuidado essencial é respeitar os períodos de secagem e liberação para tráfego. Antecipar etapas sem considerar essas orientações pode comprometer o resultado e gerar a necessidade de correções.",
+      },
+      {
+        heading: "Eficiência em todas as etapas da instalação",
+        text: "O bom desempenho de um piso vinílico depende de um conjunto de cuidados que começa na avaliação do contrapiso e termina na fixação do revestimento.",
+      },
+      {
+        text: "Com produtos para preparação, proteção contra umidade e fixação, a Linha para Vinílicos da Hídrico Química reúne soluções que atendem a diferentes necessidades dos profissionais, favorecendo uma execução mais organizada e segura.",
+        inlineLinks: [
+          { text: "Linha para Vinílicos", href: "https://www.hidricoquimica.com.br/produtos" },
+        ],
+      },
+      {
+        text: "A Hídrico Química auxilia profissionais a realizar instalações com mais segurança, praticidade e eficiência. Confira outros conteúdos do nosso blog e fique por dentro de dicas, orientações técnicas e soluções para diferentes etapas da obra.",
+        inlineLinks: [
+          { text: "nosso blog", href: "/blog" },
+        ],
+      },
+    ],
+  },
+  {
     slug: "como-umidade-influencia-comportamento-da-madeira",
     category: "Dicas",
     title: "Como a umidade influencia o comportamento da madeira",
